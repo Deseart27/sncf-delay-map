@@ -1131,7 +1131,7 @@ StopPoint:OCETrain TER-87328021,Les Cauquillous,ter,43.734451,1.754096
 StopPoint:OCETrain TER-87328195,Thésée,ter,47.322305,1.312225
 StopPoint:OCETrain TER-87334490,Cesson-Sévigné,ter,48.11281,-1.60211
 StopPoint:OCETrain TER-87334508,La Poterie,ter,48.092345,-1.630773
-StopPoint:OCETrain TER-87337378,Dives-sur-Mer Port-Guillaume,ter,49.29105600,-0.10101200
+StopPoint:OCETrain TER-87337378,Dives-sur-Mer Port-Guillaume,ter,49.291056,-0.101012
 StopPoint:OCETrain TER-87338517,Hoenheim Tram,ter,48.628622,7.758123
 StopPoint:OCETrain TER-87338525,Krimmeri Meinau,ter,48.563644,7.752614
 StopPoint:OCETrain TER-87338590,Monte-Carlo Country Club,ter,43.754354,7.448208
@@ -1357,10 +1357,10 @@ StopPoint:OCETrain TER-87444315,Serquigny,ter,49.107753,0.719289
 StopPoint:OCETrain TER-87444323,Le Grand Jardin,ter,49.150322,0.227207
 StopPoint:OCETrain TER-87444349,Pont-l'Évêque,ter,49.287044,0.191974
 StopPoint:OCETrain TER-87444372,Trouville - Deauville,ter,49.360005,0.084167
-StopPoint:OCETrain TER-87444380,Blonville-sur-Mer - Benerville,ter,49.33139800,0.035663000
-StopPoint:OCETrain TER-87444398,Villers-sur-Mer,ter,49.31587600,0.009715000
-StopPoint:OCETrain TER-87444406,Houlgate,ter,49.30019500,-0.07735500
-StopPoint:OCETrain TER-87444414,Dives - Cabourg,ter,49.28647200,-0.10769600
+StopPoint:OCETrain TER-87444380,Blonville-sur-Mer - Benerville,ter,49.331398,0.035663
+StopPoint:OCETrain TER-87444398,Villers-sur-Mer,ter,49.315876,0.009715
+StopPoint:OCETrain TER-87444406,Houlgate,ter,49.300195,-0.077355
+StopPoint:OCETrain TER-87444414,Dives - Cabourg,ter,49.286472,-0.107696
 StopPoint:OCETrain TER-87444539,Argentan,ter,48.738545,-0.025291
 StopPoint:OCETrain TER-87444562,Surdon,ter,48.664769,0.13441
 StopPoint:OCETrain TER-87444604,Sainte-Gauburge,ter,48.717282,0.428164
@@ -2053,6 +2053,7 @@ StopPoint:OCETrain TER-87611889,Moissac,ter,44.102173,1.077277
 StopPoint:OCETrain TER-87611897,Castelsarrasin,ter,44.040226,1.114155
 StopPoint:OCETrain TER-87611921,Colomiers Lycée International,ter,43.616306,1.314116
 StopPoint:OCETrain TER-87611939,Lardenne,ter,43.596688,1.383056
+StopPoint:OCETrain TER-87611954,Toulouse La Vache,ter,43.63639,1.435667
 StopPoint:OCETrain TER-87612002,Labège Innopole,ter,43.547467,1.512964
 StopPoint:OCETrain TER-87612010,Montaudran,ter,43.573691,1.480201
 StopPoint:OCETrain TER-87612028,Labège Village,ter,43.531025,1.532597
