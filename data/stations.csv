@@ -2945,6 +2945,26 @@ StopPoint:OCETrain-87271007,Paris Gare du Nord,ter,48.880136,2.354851
 StopPoint:OCETrain-87276006,Creil,ter,49.263775,2.469293
 StopPoint:OCETrain-87295600,Aulnoye-Aymeries,ter,50.197477,3.843333
 StopPoint:OCETrain-87296004,Saint-Quentin,ter,49.840025,3.296958
+StopPoint:OCETrain-87324095,Futuroscope,ter,46.669918,0.377209
+StopPoint:OCETrain-87391003,Paris Montparnasse Hall 1 - 2,ter,48.841172,2.320514
+StopPoint:OCETrain-87393009,Versailles Chantiers,ter,48.795826,2.135883
+StopPoint:OCETrain-87393579,Massy-Palaiseau,ter,48.726421,2.257528
+StopPoint:OCETrain-87394007,Chartres,ter,48.448202,1.481313
+StopPoint:OCETrain-87396002,Le Mans,ter,47.995615,0.192614
+StopPoint:OCETrain-87471003,Rennes,ter,48.103517,-1.672744
+StopPoint:OCETrain-87478404,Laval,ter,48.076255,-0.760929
+StopPoint:OCETrain-87481002,Nantes,ter,47.217491,-1.542077
+StopPoint:OCETrain-87484006,Angers Saint-Laud,ter,47.464649,-0.55677
+StopPoint:OCETrain-87487603,Saumur,ter,47.268994,-0.071403
+StopPoint:OCETrain-87543017,Les Aubrais,ter,47.926801,1.906629
+StopPoint:OCETrain-87545244,Juvisy,ter,48.68917,2.38267
+StopPoint:OCETrain-87547000,Paris Austerlitz,ter,48.842285,2.364891
+StopPoint:OCETrain-87571240,Saint-Pierre-des-Corps,ter,47.38614,0.723539
+StopPoint:OCETrain-87574004,Blois - Chambord,ter,47.585449,1.323759
+StopPoint:OCETrain-87575001,Poitiers,ter,46.582232,0.333136
+StopPoint:OCETrain-87581009,Bordeaux Saint-Jean,ter,44.825873,-0.556697
+StopPoint:OCETrain-87583005,Angoulême,ter,45.653572,0.164608
+StopPoint:OCETrain-87584052,Libourne,ter,44.915904,-0.236359
 StopPoint:OCETramTrain-80254110,Brebach,ter,49.2162000,7.02890000
 StopPoint:OCETramTrain-87181131,Graffenwald,ter,47.780823,7.224791
 StopPoint:OCETramTrain-87181289,Vieux-Thann Zone Industrielle,ter,47.80194,7.133222
