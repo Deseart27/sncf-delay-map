@@ -27689,5 +27689,78 @@
     0
    ]
   }
+ },
+ "2026-12-30": {
+  "gtfs": "2026-12-30",
+  "snapshots": 720,
+  "unreadable_snapshots": 0,
+  "empty_snapshots": 93,
+  "median_trains_in_feed": 1157,
+  "scheduled": 74839,
+  "confirmed": 74703,
+  "unconfirmed": 47,
+  "coverage": 0.9981,
+  "ter_terminus": {
+   "Auvergne-Rhône-Alpes": [
+    1193,
+    46,
+    13
+   ],
+   "Bourgogne-Franche-Comté": [
+    532,
+    29,
+    7
+   ],
+   "Bretagne": [
+    411,
+    20,
+    6
+   ],
+   "Centre Val-de-Loire": [
+    325,
+    19,
+    3
+   ],
+   "Grand Est": [
+    1258,
+    52,
+    50
+   ],
+   "Hauts-de-France": [
+    933,
+    56,
+    5
+   ],
+   "Normandie": [
+    355,
+    27,
+    5
+   ],
+   "Nouvelle Aquitaine": [
+    759,
+    33,
+    28
+   ],
+   "Occitanie": [
+    469,
+    57,
+    28
+   ],
+   "Pays-de-la-Loire": [
+    509,
+    17,
+    4
+   ],
+   "Provence Alpes Côte d'Azur": [
+    517,
+    31,
+    7
+   ],
+   "Île-de-France": [
+    3,
+    1,
+    0
+   ]
+  }
  }
 }
