@@ -1473,16 +1473,16 @@ StopPoint:OCETrain TER-87476226,Landaul - Mendon,ter,47.735988,-3.086017
 StopPoint:OCETrain TER-87476234,Landévant,ter,47.759578,-3.125131
 StopPoint:OCETrain TER-87476242,Brandérion,ter,47.782318,-3.19404
 StopPoint:OCETrain TER-87476259,Hennebont,ter,47.79913,-3.285796
-StopPoint:OCETrain TER-87476267,Les Sables Blancs,ter,47.57529000,-3.13254900
-StopPoint:OCETrain TER-87476275,L'Isthme,ter,47.54650500,-3.13369900
+StopPoint:OCETrain TER-87476267,Les Sables Blancs,ter,47.57529,-3.132549
+StopPoint:OCETrain TER-87476275,L'Isthme,ter,47.546505,-3.133699
 StopPoint:OCETrain TER-87476309,Gestel,ter,47.80299,-3.443134
 StopPoint:OCETrain TER-87476317,Quimperlé,ter,47.869375,-3.552693
-StopPoint:OCETrain TER-87476408,Belz - Ploemel,ter,47.65256800,-3.07204100
-StopPoint:OCETrain TER-87476416,Plouharnel - Carnac,ter,47.60415200,-3.11848100
-StopPoint:OCETrain TER-87476424,Penthièvre,ter,47.55802100,-3.13315800
-StopPoint:OCETrain TER-87476432,Kerhostin,ter,47.53619000,-3.13650900
-StopPoint:OCETrain TER-87476440,Saint-Pierre-Quiberon,ter,47.52077100,-3.13868900
-StopPoint:OCETrain TER-87476457,Quiberon,ter,47.48523400,-3.11838600
+StopPoint:OCETrain TER-87476408,Belz - Ploemel,ter,47.652568,-3.072041
+StopPoint:OCETrain TER-87476416,Plouharnel - Carnac,ter,47.604152,-3.118481
+StopPoint:OCETrain TER-87476424,Penthièvre,ter,47.558021,-3.133158
+StopPoint:OCETrain TER-87476432,Kerhostin,ter,47.53619,-3.136509
+StopPoint:OCETrain TER-87476440,Saint-Pierre-Quiberon,ter,47.520771,-3.138689
+StopPoint:OCETrain TER-87476457,Quiberon,ter,47.485234,-3.118386
 StopPoint:OCETrain TER-87476606,Vannes,ter,47.665169,-2.75245
 StopPoint:OCETrain TER-87476648,Sainte-Anne,ter,47.678545,-2.960609
 StopPoint:OCETrain TER-87476671,Questembert,ter,47.683021,-2.449621
